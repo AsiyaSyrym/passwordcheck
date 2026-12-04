@@ -94,3 +94,7 @@ src/
 1. `vite.config.js` ішіндегі `base` мәнін репозиторий атына сәйкестендіріңіз (`'/passguard-x/'`).
 2. GitHub → **Settings → Pages → Source: GitHub Actions**.
 3. `main` тармағына push жасағанда `.github/workflows/deploy.yml` тесттерді іске қосады, жобаны жинайды және жариялайды.
+
+## Автор (GitHub Pages)
+Мадихова Аягоз
+Сырым Асия
