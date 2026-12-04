@@ -4,7 +4,7 @@
 
 **Тақырып 5.** Құпия сөзді ағып кету базасы бойынша оны ашпай тексеру (SDT1072, «Киберқорғау», РК2 мини-жобасы).
 
-🔗 **Сайт:** https://USERNAME.github.io/passguard-x/
+🔗 **Сайт:** https://asiyasyrym.github.io/passwordcheck/
 
 ## Жоба не тексереді
 
